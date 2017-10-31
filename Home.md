@@ -1,1 +1,2 @@
 Welcome to the vrfy wiki!
+You should read [Local Deveopment Setup](https://github.com/reed-college/vrfy/wiki/Local-Development-Set-Up) to get everything installed for vrfy and then [Running the Server](https://github.com/reed-college/vrfy/wiki/Running-The-server) for how to actually run it. 
