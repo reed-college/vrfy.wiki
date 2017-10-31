@@ -17,4 +17,4 @@ Each time you want to run the server, you need to open 4 terminal tabs/windows a
 ### Tango
   * activate virtualenv
   * run `mockTango`
-  * (optional) see 'Getting Tango to work' For how to get a real version of Tango running.
+  * (optional) see [Getting Tango To Work](https://github.com/reed-college/vrfy/wiki/Getting-Tango-To-Work) For how to get a real version of Tango running.
