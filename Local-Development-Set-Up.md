@@ -22,7 +22,7 @@
 
   * (Add `/admin` to see the admin interface (which is all there really is to see right now, since the authentication is hardcoded in for this development environment) if you add some problems & problem sets and go back to the home page you'll be able to see the problem sets and problems on the main page)
 
-### If there are migrations to make:
+### If there are migrations to make (Which there will be first time you install):
   * `python3 manage.py makemigrations <app_name>`
   * `python3 manage.py migrate`
 
@@ -34,3 +34,5 @@
 
 ### Create a user for the admin interface:
   * `python3 manage.py createsuperuser`
+
+Now that you have everything set up, you can [Run the Server](https://github.com/reed-college/vrfy/wiki/Running-The-server)
